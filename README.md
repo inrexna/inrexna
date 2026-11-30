@@ -77,13 +77,13 @@
 
 <div align="center">
   <a href="https://medium.com/@inrexna" target="_blank">
-    <img src="https://github-readme-medium-recent-article.vercel.app/medium/@inrexna/0" alt="Article 0" />
+    <img src="https://github-readme-medium-recent-article.vercel.app/medium/@septian-agil-saputra/0" alt="Article 0" />
   </a>
   <a href="https://medium.com/@inrexna" target="_blank">
-    <img src="https://github-readme-medium-recent-article.vercel.app/medium/@inrexna/1" alt="Article 1" />
+    <img src="https://github-readme-medium-recent-article.vercel.app/medium/@septian-agil-saputra/1" alt="Article 1" />
   </a>
   <a href="https://medium.com/@inrexna" target="_blank">
-    <img src="https://github-readme-medium-recent-article.vercel.app/medium/@inrexna/2" alt="Article 2" />
+    <img src="https://github-readme-medium-recent-article.vercel.app/medium/@septian-agil-saputra/2" alt="Article 2" />
   </a>
 </div>
 
